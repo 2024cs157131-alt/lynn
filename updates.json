@@ -1,0 +1,6 @@
+{
+  "_help": "Add a new update by copying one block and putting it at the TOP of the list. Keep commas between blocks (none after the last one). Delete all blocks to hide the section.",
+  "posts": [
+    { "date": "2026-12-06", "title": "New website is live", "text": "Join the harvest waitlist to hear first when the next batch is ready." }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "_help": "Edit the text between quotes only. status must be one of: limited, growing, waitlist. icon must be one of: pumpkin, butternut, onion, greens. Keep the commas and brackets.",
+  "items": [
+    { "name": "Organic Pumpkins", "icon": "pumpkin", "status": "limited", "description": "Grown from saved indigenous Gilgil seeds. Sweet, dense flesh with deep, old-fashioned flavour.", "note": "Harvest: small batches" },
+    { "name": "Organic Butternuts", "icon": "butternut", "status": "waitlist", "description": "Smooth, nutty and naturally sweet. Perfect for soups, roasting and baby-friendly purees.", "note": "Next harvest: join the list" },
+    { "name": "Red Onions (Kitongu)", "icon": "onion", "status": "growing", "description": "Firm, pungent Kitongu onions grown without chemicals. Coming up in the beds now.", "note": "Maturing in the field" },
+    { "name": "Seasonal Leafy Greens & Vegetables", "icon": "greens", "status": "growing", "description": "A rotating basket of whatever is freshest on the farm, picked the day it ships.", "note": "Varies by season" }
+  ]
+}

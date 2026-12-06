@@ -180,3 +180,9 @@ footer a:hover{color:#f4b35c}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;margin-bottom:1.6rem}
+.post{background:var(--sand);border-radius:var(--radius);padding:1.3rem 1.4rem;border:1px solid rgba(92,64,51,.1)}
+.post time{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--pumpkin)}
+.post h3{font-size:1.25rem;margin:.3rem 0 .4rem}
+.post p{font-size:.93rem;color:#5b514a}
