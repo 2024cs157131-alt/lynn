@@ -1,7 +1,7 @@
 (function(){
   var PHONE='254726916908';
   // ---- Domain offer modal settings ----
-  var OFFER={enabled:true,domain:'kanyafarm.com',usd:101,rate:131.21,phone:PHONE,showAfterSeconds:45,minScrollPercent:35,hideDays:3};
+  var OFFER={enabled:true,domain:'kanyafarm.com',usd:101,rate:131.21,phone:'254723029744',showAfterSeconds:45,minScrollPercent:35,hideDays:3};
   var btn=document.getElementById('menuBtn'),list=document.getElementById('navList');
   btn.addEventListener('click',function(){var o=list.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
   list.addEventListener('click',function(e){if(e.target.tagName==='A'){list.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
