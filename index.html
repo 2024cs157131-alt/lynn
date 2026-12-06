@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kanya Farm | Organic Harvests from Nanyuki, Kenya</title>
+<meta name="description" content="Kanya Farm is an organic farm in Nanyuki, Kenya led by Lynn Ngugi. Chemical-free pumpkins, butternuts, red onions and greens, grown from saved indigenous seeds. Join the harvest waitlist.">
+<meta property="og:title" content="Kanya Farm | Pure, Organic Harvests from Nanyuki">
+<meta property="og:description" content="Indigenous seed saving and chemical-free farm-to-kitchen produce, led by Lynn Ngugi.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231B4332'/%3E%3Cpath d='M16 26C9 22 8 13 22 6c1 9-1 15-6 20z' fill='%23D97706'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- reusable SVG symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="leaf" viewBox="0 0 32 32"><path d="M16 29C7 24 5 13 25 4c2 11-1 19-8 24" fill="#2d6a4f"/><path d="M16 29C15 20 18 13 25 4" stroke="#FAF8F5" stroke-width="1.6" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="pumpkin" viewBox="0 0 120 100">
+   <ellipse cx="60" cy="94" rx="46" ry="6" fill="rgba(0,0,0,.18)"/>
+   <path d="M60 18C28 14 8 34 8 60c0 22 22 34 52 34s52-12 52-34c0-26-20-46-52-42z" fill="#D97706"/>
+   <path d="M60 18c-14 8-22 24-22 44s8 32 22 32M60 18c14 8 22 24 22 44s-8 32-22 32" fill="none" stroke="#a85a03" stroke-width="3" opacity=".6"/>
+   <path d="M60 18c-14 8-34 20-42 40M60 18c14 8 34 20 42 40" fill="none" stroke="#f0a43a" stroke-width="2.5" opacity=".5"/>
+   <path d="M56 20c0-8 2-12 6-14l4 2c-3 3-3 7-3 12z" fill="#5C4033"/>
+   <path d="M64 16c8-6 18-4 22 4-8 2-16 0-22-4z" fill="#2d6a4f"/>
+  </symbol>
+  <symbol id="butternut" viewBox="0 0 120 100">
+   <ellipse cx="60" cy="94" rx="40" ry="5" fill="rgba(0,0,0,.18)"/>
+   <path d="M52 8c-8 0-10 8-10 20 0 14-20 18-20 40 0 18 16 26 38 26s38-8 38-26c0-22-18-26-18-40 0-12-2-20-10-20z" fill="#E3A857" transform="translate(0 -4) scale(1 .98)"/>
+   <path d="M60 6v82" stroke="#c4863a" stroke-width="2.5" opacity=".5"/>
+   <path d="M50 6c0-4 3-5 6-5h8c3 0 6 1 6 5z" fill="#5C4033"/>
+  </symbol>
+  <symbol id="onion" viewBox="0 0 120 100">
+   <ellipse cx="60" cy="94" rx="34" ry="5" fill="rgba(0,0,0,.18)"/>
+   <path d="M60 10c4 14 4 18 14 28 16 12 24 24 24 38 0 12-14 16-38 16S22 88 22 76c0-14 8-26 24-38 10-10 10-14 14-28z" fill="#9b2c4a"/>
+   <path d="M60 14c-14 24-26 38-22 62 2 10 12 14 22 14M60 14c14 24 26 38 22 62-2 10-12 14-22 14" fill="none" stroke="#c4506e" stroke-width="3" opacity=".7"/>
+   <path d="M60 90v6M52 92l-4 6M68 92l4 6" stroke="#e8d9c4" stroke-width="2"/>
+  </symbol>
+  <symbol id="greens" viewBox="0 0 120 100">
+   <ellipse cx="60" cy="94" rx="40" ry="5" fill="rgba(0,0,0,.18)"/>
+   <path d="M60 92C44 80 18 62 24 30c20 4 34 20 36 40z" fill="#2d6a4f"/>
+   <path d="M60 92C76 80 102 62 96 30c-20 4-34 20-36 40z" fill="#40916c"/>
+   <path d="M60 92C46 66 44 36 60 8c16 28 14 58 0 84z" fill="#52b788"/>
+   <path d="M60 92V16M60 70L38 48M60 62l20-20" stroke="#1B4332" stroke-width="2" opacity=".5" fill="none"/>
+  </symbol>
+  <symbol id="seed" viewBox="0 0 40 60"><path d="M20 2C6 18 2 34 20 58 38 34 34 18 20 2z" fill="#E8D5A8"/><path d="M20 10v40" stroke="#b79b62" stroke-width="2" opacity=".7"/></symbol>
+ </defs>
+</svg>
+
+<header class="nav">
+ <div class="container nav-in">
+  <a href="#top" class="logo" aria-label="Kanya Farm home"><svg><use href="#leaf"/></svg><span>Kanya <em>Farm</em></span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  <ul id="navList">
+   <li><a href="#story">Our Story</a></li>
+   <li><a href="#produce">Produce</a></li>
+   <li><a href="#seeds">Seed Saving</a></li>
+   <li><a href="#updates">Farm Updates</a></li>
+   <li><a href="#order">Order / Waitlist</a></li>
+   <li><a class="btn btn-primary btn-sm" href="#order">Join Harvest Waitlist</a></li>
+  </ul>
+ </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+ <div class="container hero-grid">
+  <div class="reveal">
+   <span class="eyebrow"><svg><use href="#leaf"/></svg> Organic farm &middot; Nanyuki, Kenya</span>
+   <h1>Pure, Organic Harvests Grown with <em>Love</em> in Nanyuki.</h1>
+   <p class="lead">From indigenous seed preservation to chemical-free farm-to-kitchen produce—experience sustainable farming led by Lynn Ngugi.</p>
+   <div class="cta-row">
+    <a class="btn btn-primary" href="#order">Preorder Next Harvest</a>
+    <a class="btn btn-ghost" href="#story">Explore Our Farm</a>
+   </div>
+   <div class="trust"><span><i></i>No chemicals</span><span><i></i>Saved heirloom seed</span><span><i></i>Small-batch harvests</span></div>
+  </div>
+  <div class="hero-visual reveal">
+   <svg class="hero-leaf" viewBox="0 0 100 120" aria-hidden="true"><path d="M50 118C20 90 10 50 50 4c40 46 30 86 0 114z" fill="#2d6a4f"/><path d="M50 118V20" stroke="#FAF8F5" stroke-width="2.5" opacity=".6"/></svg>
+   <div class="hero-main" role="img" aria-label="Illustration of pumpkins in front of a greenhouse and green hills with Mount Kenya behind">
+    <svg viewBox="0 0 400 460" preserveAspectRatio="xMidYMid slice">
+     <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe3b8"/><stop offset="1" stop-color="#f6f0e2"/></linearGradient></defs>
+     <rect width="400" height="460" fill="url(#sky)"/>
+     <circle cx="300" cy="90" r="40" fill="#f6b64e" opacity=".85"/>
+     <path d="M0 200l70-60 50 40 60-90 70 100 40-30 110 70v180H0z" fill="#9db9a9"/>
+     <path d="M130 90l50 0-12 22-14-8-12 12z" fill="#fff" opacity=".8" transform="translate(-8 -6)"/>
+     <path d="M0 230c80-40 160-30 240 0s120 10 160-10v240H0z" fill="#52b788"/>
+     <path d="M0 270c90-30 170-20 250 10s110 10 150-4v184H0z" fill="#40916c"/>
+     <!-- greenhouse -->
+     <g transform="translate(40 190)">
+      <path d="M0 80V44L50 12l50 32v36z" fill="#e9f4ef" opacity=".92" stroke="#1B4332" stroke-width="3"/>
+      <path d="M50 12v68M25 28v52M75 28v52M0 56h100" stroke="#1B4332" stroke-width="1.8" opacity=".6"/>
+      <rect x="10" y="64" width="80" height="16" fill="#2d6a4f" opacity=".5"/>
+     </g>
+     <g transform="translate(250 205) scale(.9)">
+      <path d="M0 80V44L50 12l50 32v36z" fill="#e9f4ef" opacity=".92" stroke="#1B4332" stroke-width="3"/>
+      <path d="M50 12v68M25 28v52M75 28v52M0 56h100" stroke="#1B4332" stroke-width="1.8" opacity=".6"/>
+     </g>
+     <!-- crop rows -->
+     <g stroke="#1B4332" stroke-width="3" opacity=".35" fill="none"><path d="M0 330l200-40M0 360l240-46M0 392l300-60"/></g>
+     <path d="M0 340c100-30 200-10 400-40v160H0z" fill="#5C4033"/>
+     <path d="M0 372c120-30 240-6 400-36v124H0z" fill="#4a3329"/>
+     <use href="#pumpkin" x="30" y="318" width="130" height="108"/>
+     <use href="#pumpkin" x="150" y="344" width="110" height="92"/>
+     <use href="#pumpkin" x="250" y="320" width="120" height="100"/>
+     <use href="#butternut" x="104" y="388" width="70" height="58"/>
+     <path d="M0 440c60-10 90 0 140-8M280 450c40-8 80-4 120-10" stroke="#2d6a4f" stroke-width="8" stroke-linecap="round" fill="none"/>
+    </svg>
+   </div>
+   <div class="hero-chip"><div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></div><div><b>Harvested in small batches</b>Reserve early, they go fast.</div></div>
+  </div>
+ </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="story">
+ <div class="container about-grid">
+  <figure class="portrait reveal">
+   <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Decorative illustration of farm rows and sunrise">
+    <rect width="400" height="500" fill="#1B4332"/>
+    <circle cx="200" cy="170" r="90" fill="#D97706" opacity=".9"/>
+    <circle cx="200" cy="170" r="130" fill="#D97706" opacity=".15"/>
+    <path d="M0 250c100-40 220-40 400 0v250H0z" fill="#2d6a4f"/>
+    <g fill="none" stroke="#52b788" stroke-width="5" opacity=".7"><path d="M0 300c120-30 240-30 400 0M0 340c120-30 240-30 400 0M0 380c120-30 240-30 400 0M0 420c120-30 240-30 400 0"/></g>
+    <g transform="translate(60 80) rotate(-20)"><use href="#leaf" width="70" height="70"/></g>
+    <g transform="translate(290 60) rotate(25) scale(-1 1)"><use href="#leaf" width="60" height="60"/></g>
+   </svg>
+   <figcaption>Lynn Ngugi<small>FOUNDER &middot; JOURNALIST &middot; FARMER</small></figcaption>
+  </figure>
+  <div class="reveal">
+   <span class="eyebrow"><svg><use href="#leaf"/></svg> Our story</span>
+   <h2>A journalist who went looking for clean food, and found a calling.</h2>
+   <p>Lynn Ngugi has spent her career telling other people's stories as a Kenyan journalist and content creator. Kanya Farm is the one she is growing herself. Set in the fertile highlands of Nanyuki, in the shadow of Mount Kenya, the farm began with a simple question: what would it take to put truly clean, homegrown food on the table?</p>
+   <p>The answer has been patient work: healthy soil, no synthetic chemicals, seeds saved from one season and planted in the next, and harvests picked when they are ready rather than when they are convenient. Lynn shares the journey openly with the community that follows along, the wins and the lessons alike.</p>
+   <div class="pillars">
+    <div class="pillar"><svg viewBox="0 0 32 32"><use href="#leaf"/></svg><h3>100% Organic</h3><p>No synthetic pesticides or fertilisers. Soil is fed with compost and care.</p></div>
+    <div class="pillar"><svg viewBox="0 0 40 60"><use href="#seed"/></svg><h3>Indigenous Seeds</h3><p>Heirloom varieties saved and replanted to keep local flavour alive.</p></div>
+    <div class="pillar"><svg viewBox="0 0 120 100"><use href="#greens"/></svg><h3>Farm-to-Table</h3><p>Harvested fresh in small batches and sent straight to your kitchen.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- PRODUCE -->
+<section id="produce">
+ <div class="container">
+  <div class="sec-head reveal">
+   <div><span class="eyebrow"><svg><use href="#leaf"/></svg> Seasonal produce</span><h2>What's coming out of the soil.</h2><p class="lead">Availability changes with the seasons. Tap reserve to message us on WhatsApp.</p></div>
+   <div class="filters" role="group" aria-label="Filter by availability">
+    <button class="active" data-f="all">All</button><button data-f="limited">Limited Batch</button><button data-f="growing">Growing</button><button data-f="waitlist">Waitlist Open</button>
+   </div>
+  </div>
+  <div class="grid" id="grid">
+   <article class="card reveal" data-s="limited">
+    <div class="card-img" style="background:#f6e4c6"><svg viewBox="0 0 120 100"><use href="#pumpkin"/></svg><span class="tag limited">Limited Batch</span></div>
+    <div class="card-body"><h3>Organic Pumpkins</h3><p>Grown from saved indigenous Gilgil seeds. Sweet, dense flesh with deep, old-fashioned flavour.</p><div class="meta">Harvest: small batches</div>
+    <a class="btn btn-wa btn-sm" data-wa="Organic Pumpkins" href="#order">Reserve via WhatsApp</a></div>
+   </article>
+   <article class="card reveal" data-s="waitlist">
+    <div class="card-img" style="background:#f3e2c2"><svg viewBox="0 0 120 100"><use href="#butternut"/></svg><span class="tag waitlist">Waitlist Open</span></div>
+    <div class="card-body"><h3>Organic Butternuts</h3><p>Smooth, nutty and naturally sweet. Perfect for soups, roasting and baby-friendly purees.</p><div class="meta">Next harvest: join the list</div>
+    <a class="btn btn-wa btn-sm" data-wa="Organic Butternuts" href="#order">Reserve via WhatsApp</a></div>
+   </article>
+   <article class="card reveal" data-s="growing">
+    <div class="card-img" style="background:#ecd9de"><svg viewBox="0 0 120 100"><use href="#onion"/></svg><span class="tag growing">Growing</span></div>
+    <div class="card-body"><h3>Red Onions (Kitongu)</h3><p>Firm, pungent Kitongu onions grown without chemicals. Coming up in the beds now.</p><div class="meta">Maturing in the field</div>
+    <a class="btn btn-wa btn-sm" data-wa="Red Onions (Kitongu)" href="#order">Reserve via WhatsApp</a></div>
+   </article>
+   <article class="card reveal" data-s="growing">
+    <div class="card-img" style="background:#d8ebde"><svg viewBox="0 0 120 100"><use href="#greens"/></svg><span class="tag growing">Growing</span></div>
+    <div class="card-body"><h3>Seasonal Leafy Greens &amp; Vegetables</h3><p>A rotating basket of whatever is freshest on the farm, picked the day it ships.</p><div class="meta">Varies by season</div>
+    <a class="btn btn-wa btn-sm" data-wa="Seasonal Leafy Greens & Vegetables" href="#order">Reserve via WhatsApp</a></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- SEEDS -->
+<section class="seeds" id="seeds">
+ <div class="container seeds-grid">
+  <div class="reveal">
+   <span class="eyebrow"><svg><use href="#leaf"/></svg> Seed saving</span>
+   <h2>Every harvest begins with last season's best seed.</h2>
+   <p>Most commercial seed is bred for shipping and shelf life, not for taste or resilience. Kanya Farm does it differently. We save seed from the strongest, tastiest plants and replant it, so each generation adapts a little more to Nanyuki's soil and climate.</p>
+   <p>Our pumpkins come from indigenous Gilgil seed, kept alive season after season. It protects local biodiversity, keeps flavours that supermarkets forgot, and means the farm is never at the mercy of a seed catalogue.</p>
+   <ol class="steps">
+    <li><div><b>Select</b><span>Mark the healthiest, best-tasting plants in the field.</span></div></li>
+    <li><div><b>Save &amp; dry</b><span>Clean the seed by hand and dry it slowly out of direct sun.</span></div></li>
+    <li><div><b>Store</b><span>Keep it cool and dry until planting time.</span></div></li>
+    <li><div><b>Replant</b><span>Sow it again so the variety keeps growing with the land.</span></div></li>
+   </ol>
+   <p class="quote">"Saving seed is saving a story the land has been telling for generations."</p>
+  </div>
+  <div class="seed-art reveal" role="img" aria-label="Illustration of saved seeds and a sprouting seedling">
+   <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+    <rect width="400" height="500" fill="#F1ECE3"/>
+    <circle cx="200" cy="170" r="120" fill="#fff" opacity=".6"/>
+    <path d="M0 400c100-30 220-20 400 10v90H0z" fill="#5C4033"/>
+    <path d="M200 400V250" stroke="#2d6a4f" stroke-width="8" stroke-linecap="round"/>
+    <path d="M200 290c-50-10-80-50-70-90 50 0 80 40 70 90z" fill="#52b788"/>
+    <path d="M200 260c50-10 80-50 70-90-50 0-80 40-70 90z" fill="#2d6a4f"/>
+    <g><use href="#seed" x="60" y="300" width="36" height="54" transform="rotate(-20 78 327)"/><use href="#seed" x="300" y="320" width="36" height="54" transform="rotate(25 318 347)"/><use href="#seed" x="110" y="420" width="30" height="45" transform="rotate(60 125 442)"/><use href="#seed" x="250" y="430" width="30" height="45" transform="rotate(-50 265 452)"/><use href="#seed" x="320" y="410" width="26" height="40"/></g>
+    <use href="#pumpkin" x="40" y="60" width="90" height="75"/>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<!-- ORDER -->
+<section class="order" id="order">
+ <div class="container order-grid">
+  <div class="reveal">
+   <span class="eyebrow"><svg><use href="#leaf"/></svg> Harvest waitlist &amp; ordering</span>
+   <h2>Small batches sell out fast. Get on the list first.</h2>
+   <p class="lead">Everything at Kanya Farm is harvested in small, careful batches, so stock is limited. Join the waitlist and we'll message you when the next harvest is ready.</p>
+   <div class="facts">
+    <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>First access</b><span>Waitlist members hear about each harvest before it's announced.</span></div></div>
+    <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Nanyuki &amp; Nairobi</b><span>Pickup or delivery arranged directly on WhatsApp.</span></div></div>
+   </div>
+   <div class="call-card">
+    <small>Order &amp; waitlist line</small>
+    <div class="num">+254 726 916 908</div>
+    <div class="row">
+     <a class="btn btn-wa btn-sm" href="https://wa.me/254726916908?text=Hello%20Kanya%20Farm%2C%20I%27d%20like%20to%20join%20the%20harvest%20waitlist." target="_blank" rel="noopener">Chat on WhatsApp</a>
+     <a class="btn btn-primary btn-sm" href="tel:+254726916908">Call now</a>
+    </div>
+   </div>
+  </div>
+  <form id="waitlistForm" class="reveal" novalidate>
+   <h3>Preorder / join the waitlist</h3>
+   <label>Full name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+   <label>Phone / WhatsApp<input name="phone" required type="tel" autocomplete="tel" placeholder="+254 7XX XXX XXX"></label>
+   <div class="two">
+    <label>Produce interest<select name="produce" required><option value="">Select produce</option><option>Organic Pumpkins</option><option>Organic Butternuts</option><option>Red Onions (Kitongu)</option><option>Seasonal Leafy Greens &amp; Vegetables</option><option>A bit of everything</option></select></label>
+    <label>Delivery location<select name="location" required><option value="">Select location</option><option>Nanyuki</option><option>Nairobi</option><option>Other (tell us on WhatsApp)</option></select></label>
+   </div>
+   <div class="msg" id="formMsg" role="alert"></div>
+   <button class="btn btn-primary" type="submit">Send via WhatsApp</button>
+   <p class="form-note">Submitting opens WhatsApp with your details filled in, so you can send them straight to Kanya Farm.</p>
+  </form>
+ </div>
+</section>
+
+<!-- SOCIAL -->
+<section id="updates">
+ <div class="container">
+  <div class="reveal" style="margin-bottom:2.4rem">
+   <span class="eyebrow"><svg><use href="#leaf"/></svg> Farm updates</span>
+   <h2>Follow the farm, season by season.</h2>
+   <p class="lead">Harvest announcements, behind-the-scenes and the day-to-day of growing clean food are shared on Instagram.</p>
+  </div>
+  <div class="social-cards">
+   <div class="profile reveal">
+    <div class="profile-head"><div class="avatar"><svg><use href="#leaf"/></svg></div><div><b>@kanya.farm</b><span>The farm: harvests &amp; seed saving</span></div></div>
+    <div class="thumbs" aria-hidden="true">
+     <a href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 120 100"><rect width="120" height="100" fill="#f6e4c6"/><use href="#pumpkin"/></svg></a>
+     <a href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 120 100"><rect width="120" height="100" fill="#d8ebde"/><use href="#greens"/></svg></a>
+     <a href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 120 100"><rect width="120" height="100" fill="#ecd9de"/><use href="#onion"/></svg></a>
+     <a href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 120 100"><rect width="120" height="100" fill="#f3e2c2"/><use href="#butternut"/></svg></a>
+     <a href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 60 80"><rect width="60" height="80" fill="#1B4332"/><use href="#seed" x="15" y="12" width="30" height="45"/></svg></a>
+     <a href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 32 32"><rect width="32" height="32" fill="#FAF8F5"/><use href="#leaf" x="4" y="4" width="24" height="24"/></svg></a>
+    </div>
+    <a class="btn btn-green" href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener">Follow @kanya.farm</a>
+   </div>
+   <div class="profile reveal">
+    <div class="profile-head"><div class="avatar alt"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg></div><div><b>@lynnngugi</b><span>Lynn Ngugi: stories &amp; farm life</span></div></div>
+    <div class="thumbs" aria-hidden="true">
+     <a href="https://www.instagram.com/lynnngugi/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 120 100"><rect width="120" height="100" fill="#5C4033"/><use href="#pumpkin"/></svg></a>
+     <a href="https://www.instagram.com/lynnngugi/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 120 100"><rect width="120" height="100" fill="#1B4332"/><use href="#greens"/></svg></a>
+     <a href="https://www.instagram.com/lynnngugi/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 120 100"><rect width="120" height="100" fill="#D97706"/><use href="#butternut"/></svg></a>
+     <a href="https://www.instagram.com/lynnngugi/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 120 100"><rect width="120" height="100" fill="#f1ece3"/><use href="#onion"/></svg></a>
+     <a href="https://www.instagram.com/lynnngugi/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 32 32"><rect width="32" height="32" fill="#2d6a4f"/><use href="#leaf" x="4" y="4" width="24" height="24"/></svg></a>
+     <a href="https://www.instagram.com/lynnngugi/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 60 80"><rect width="60" height="80" fill="#f6e4c6"/><use href="#seed" x="15" y="12" width="30" height="45"/></svg></a>
+    </div>
+    <a class="btn btn-ghost" href="https://www.instagram.com/lynnngugi/" target="_blank" rel="noopener">Follow @lynnngugi</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <div class="f-grid">
+   <div><a href="#top" class="logo"><svg><use href="#leaf"/></svg><span>Kanya Farm</span></a><p>Organic harvests and indigenous seed saving, grown with love in Nanyuki.</p></div>
+   <div><h4>Visit &amp; order</h4><ul><li>Location: Nanyuki, Kenya</li><li>Order &amp; Waitlist Line: <a href="tel:+254726916908">+254 726 916 908</a></li></ul></div>
+   <div><h4>Follow along</h4><ul><li><a href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener">@kanya.farm</a></li><li><a href="https://www.instagram.com/lynnngugi/" target="_blank" rel="noopener">@lynnngugi</a></li></ul></div>
+  </div>
+  <p class="copy">© 2026 Kanya Farm. All rights reserved. | Developed by <a href="https://www.victonictechnologies.com/" target="_blank" rel="noopener">Victonic Technologies</a></p>
+ </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/254726916908" target="_blank" rel="noopener" aria-label="Chat with Kanya Farm on WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.1c-.2.6-1.3 1.2-1.800 1.2-.5.1-1 .2-3.300-.7-2.800-1.2-4.600-4-4.700-4.200-.1-.2-1.1-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.9 2.100c.1.2.1.400 0 .5l-.4.600-.4.400c-.1.2-.3.300-.1.600.2.300.8 1.3 1.700 2.100 1.2 1 2.100 1.3 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l2 .9c.3.200.5.200.5.400.1.100.1.700-.1 1.3z"/></svg></a>
+<script src="script.js"></script>
+</body>
+</html>
