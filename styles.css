@@ -186,3 +186,8 @@ footer a:hover{color:#f4b35c}
 .post time{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--pumpkin)}
 .post h3{font-size:1.25rem;margin:.3rem 0 .4rem}
 .post p{font-size:.93rem;color:#5b514a}
+
+.faq{padding-bottom:20px}
+.faq details{background:#fff;border:1px solid rgba(92,64,51,.12);border-radius:20px;padding:1rem 1.3rem;margin-bottom:.8rem}
+.faq summary{cursor:pointer;font-family:var(--serif);font-size:1.1rem;color:var(--forest);font-weight:600}
+.faq details p{margin-top:.6rem;color:#5b514a;font-size:.95rem}
