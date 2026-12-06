@@ -191,3 +191,19 @@ footer a:hover{color:#f4b35c}
 .faq details{background:#fff;border:1px solid rgba(92,64,51,.12);border-radius:20px;padding:1rem 1.3rem;margin-bottom:.8rem}
 .faq summary{cursor:pointer;font-family:var(--serif);font-size:1.1rem;color:var(--forest);font-weight:600}
 .faq details p{margin-top:.6rem;color:#5b514a;font-size:.95rem}
+
+.modal{position:fixed;inset:0;z-index:100;background:rgba(20,39,31,.65);backdrop-filter:blur(4px);display:grid;place-items:center;padding:1rem;opacity:0;transition:opacity .3s}
+.modal[hidden]{display:none}
+.modal.show{opacity:1}
+.modal-box{position:relative;background:var(--cream);border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.4rem);max-width:480px;width:100%;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);transform:translateY(16px);transition:transform .3s}
+.modal.show .modal-box{transform:none}
+.modal-box h2{font-size:clamp(1.6rem,4vw,2.1rem)}
+.modal-box p{color:#5b514a;margin-bottom:1.2rem}
+.modal-x{position:absolute;right:14px;top:10px;width:40px;height:40px;border:0;background:transparent;font-size:2rem;line-height:1;color:var(--soil);cursor:pointer;border-radius:50%}
+.modal-x:hover{background:var(--sand)}
+.modal-leaf{width:34px;height:34px;margin-bottom:.4rem}
+.offer-price{background:var(--sand);border-radius:20px;padding:1rem 1.2rem;margin-bottom:1.3rem;display:grid;gap:.1rem}
+.offer-price b{font-family:var(--serif);font-size:2.4rem;color:var(--pumpkin);line-height:1}
+.offer-price span{font-weight:700;color:var(--forest)}
+.offer-price small{color:#7a6e64}
+.modal .row{display:flex;gap:.7rem;flex-wrap:wrap}

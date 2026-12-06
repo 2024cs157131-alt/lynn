@@ -1,5 +1,7 @@
 (function(){
   var PHONE='254726916908';
+  // ---- Domain offer modal settings ----
+  var OFFER={enabled:true,domain:'kanyafarm.com',usd:101,rate:131.21,phone:PHONE,showAfterSeconds:45,minScrollPercent:35,hideDays:3};
   var btn=document.getElementById('menuBtn'),list=document.getElementById('navList');
   btn.addEventListener('click',function(){var o=list.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
   list.addEventListener('click',function(e){if(e.target.tagName==='A'){list.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
@@ -67,4 +69,46 @@
     var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
     els.forEach(function(el){io.observe(el)});
   }else els.forEach(function(el){el.classList.add('in')});
+
+  // ---- Domain offer modal ----
+  (function(){
+    var m=document.getElementById('offerModal');if(!m||!OFFER.enabled)return;
+    var testing=/[?&]offer=1/.test(location.search),KEY='kanyaOfferSeen';
+    try{var t=+localStorage.getItem(KEY);if(!testing&&t&&Date.now()-t<OFFER.hideDays*864e5)return}catch(e){}
+    var kes=(OFFER.usd*OFFER.rate).toLocaleString('en-KE',{minimumFractionDigits:2,maximumFractionDigits:2});
+    document.getElementById('offerDomain').textContent=OFFER.domain;
+    document.getElementById('offerUsd').textContent='$'+OFFER.usd;
+    document.getElementById('offerKes').textContent='≈ KES '+kes;
+    document.getElementById('offerRate').textContent='at a rate of '+OFFER.rate+' KES per USD';
+    var text='Hello! I saw the Kanya Farm website and I am interested in buying the domain '+OFFER.domain+' for $'+OFFER.usd+' (about KES '+kes+' at a rate of '+OFFER.rate+'). Is it still available?';
+    document.getElementById('offerWa').href='https://wa.me/'+OFFER.phone+'?text='+encodeURIComponent(text);
+    var timeUp=false,scrolled=false,shown=false,last=null;
+    function check(){if(!shown&&timeUp&&scrolled)open()}
+    function open(){
+      shown=true;last=document.activeElement;m.hidden=false;requestAnimationFrame(function(){m.classList.add('show')});
+      document.getElementById('offerClose').focus();
+    }
+    function close(){
+      m.classList.remove('show');setTimeout(function(){m.hidden=true},300);
+      try{localStorage.setItem(KEY,String(Date.now()))}catch(e){}
+      if(last&&last.focus)last.focus();
+    }
+    setTimeout(function(){timeUp=true;check()},(testing?3:OFFER.showAfterSeconds)*1000);
+    window.addEventListener('scroll',function(){
+      var d=document.documentElement,p=(d.scrollTop+innerHeight)/d.scrollHeight*100;
+      if(p>=OFFER.minScrollPercent){scrolled=true;check()}
+    },{passive:true});
+    document.getElementById('offerClose').addEventListener('click',close);
+    document.getElementById('offerLater').addEventListener('click',close);
+    document.getElementById('offerWa').addEventListener('click',function(){try{localStorage.setItem(KEY,String(Date.now()))}catch(e){}});
+    m.addEventListener('click',function(e){if(e.target===m)close()});
+    document.addEventListener('keydown',function(e){
+      if(m.hidden)return;
+      if(e.key==='Escape')close();
+      if(e.key==='Tab'){var f=m.querySelectorAll('button,a[href]'),a=f[0],z=f[f.length-1];
+        if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}
+        else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+    });
+    if(testing){scrolled=true}
+  })();
 })();
