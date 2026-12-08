@@ -1,5 +1,5 @@
 (function(){
-  var PHONE='254726916908';
+  var PHONE='254700123456';
   // ---- Domain offer modal settings ----
   var OFFER={enabled:true,domain:'kanyafarm.com',usd:101,rate:131.21,phone:'254723029744',showAfterSeconds:45,minScrollPercent:35,hideDays:3};
   var btn=document.getElementById('menuBtn'),list=document.getElementById('navList');

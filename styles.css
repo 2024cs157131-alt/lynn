@@ -207,3 +207,5 @@ footer a:hover{color:#f4b35c}
 .offer-price span{font-weight:700;color:var(--forest)}
 .offer-price small{color:#7a6e64}
 .modal .row{display:flex;gap:.7rem;flex-wrap:wrap}
+
+.social-cards{grid-template-columns:minmax(0,640px);justify-content:center}
