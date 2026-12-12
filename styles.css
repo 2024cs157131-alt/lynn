@@ -209,3 +209,10 @@ footer a:hover{color:#f4b35c}
 .modal .row{display:flex;gap:.7rem;flex-wrap:wrap}
 
 .social-cards{grid-template-columns:minmax(0,640px);justify-content:center}
+
+.ic{width:1.15em;height:1.15em;flex:none;stroke:none}
+.btn .ic{width:1.2em;height:1.2em}
+.trust .ic{width:1.1em;height:1.1em;color:var(--pumpkin)}
+footer .fi{display:flex;gap:.55rem;align-items:center}
+footer .fi .ic{color:#f4b35c}
+.btn:hover .ic{transform:translateX(0)}

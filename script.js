@@ -30,7 +30,7 @@
       var s=TAGS[p.status]?p.status:'growing',ic=BG[p.icon]?p.icon:'greens';
       return '<article class="card in" data-s="'+s+'"><div class="card-img" style="background:'+BG[ic]+'"><svg viewBox="0 0 120 100"><use href="#'+ic+'"/></svg><span class="tag '+s+'">'+TAGS[s]+'</span></div>'+
       '<div class="card-body"><h3>'+esc(p.name)+'</h3><p>'+esc(p.description)+'</p><div class="meta">'+esc(p.note)+'</div>'+
-      '<a class="btn btn-wa btn-sm" data-wa="'+esc(p.name)+'" href="#order">Reserve via WhatsApp</a></div></article>';
+      '<a class="btn btn-wa btn-sm" data-wa="'+esc(p.name)+'" href="#order"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg> Reserve via WhatsApp</a></div></article>';
     }).join('');
     cards=document.querySelectorAll('#grid .card');wire();
   }).catch(function(){});

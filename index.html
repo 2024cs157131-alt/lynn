@@ -26,7 +26,10 @@
 <meta name="twitter:title" content="Kanya Farm | Organic Harvests from Nanyuki, Kenya">
 <meta name="twitter:description" content="Chemical-free produce and indigenous seed saving, led by Lynn Ngugi.">
 <meta name="twitter:image" content="https://kanyafarm.com/og-image.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231B4332'/%3E%3Cpath d='M16 26C9 22 8 13 22 6c1 9-1 15-6 20z' fill='%23D97706'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
@@ -66,6 +69,12 @@
    <path d="M60 92C46 66 44 36 60 8c16 28 14 58 0 84z" fill="#52b788"/>
    <path d="M60 92V16M60 70L38 48M60 62l20-20" stroke="#1B4332" stroke-width="2" opacity=".5" fill="none"/>
   </symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-4.9A9 9 0 1 1 8 19.4L3 21z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z"/></g></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></symbol>
   <symbol id="seed" viewBox="0 0 40 60"><path d="M20 2C6 18 2 34 20 58 38 34 34 18 20 2z" fill="#E8D5A8"/><path d="M20 10v40" stroke="#b79b62" stroke-width="2" opacity=".7"/></symbol>
  </defs>
 </svg>
@@ -94,10 +103,10 @@
    <h1>Pure, Organic Harvests Grown with <em>Love</em> in Nanyuki.</h1>
    <p class="lead">From indigenous seed preservation to chemical-free farm-to-kitchen produce—experience sustainable farming led by Lynn Ngugi.</p>
    <div class="cta-row">
-    <a class="btn btn-primary" href="#order">Preorder Next Harvest</a>
+    <a class="btn btn-primary" href="#order">Preorder Next Harvest <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     <a class="btn btn-ghost" href="#story">Explore Our Farm</a>
    </div>
-   <div class="trust"><span><i></i>No chemicals</span><span><i></i>Saved heirloom seed</span><span><i></i>Small-batch harvests</span></div>
+   <div class="trust"><span><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>No chemicals</span><span><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Saved heirloom seed</span><span><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Small-batch harvests</span></div>
   </div>
   <div class="hero-visual reveal">
    <svg class="hero-leaf" viewBox="0 0 100 120" aria-hidden="true"><path d="M50 118C20 90 10 50 50 4c40 46 30 86 0 114z" fill="#2d6a4f"/><path d="M50 118V20" stroke="#FAF8F5" stroke-width="2.5" opacity=".6"/></svg>
@@ -178,22 +187,22 @@
    <article class="card reveal" data-s="limited">
     <div class="card-img" style="background:#f6e4c6"><svg viewBox="0 0 120 100"><use href="#pumpkin"/></svg><span class="tag limited">Limited Batch</span></div>
     <div class="card-body"><h3>Organic Pumpkins</h3><p>Grown from saved indigenous Gilgil seeds. Sweet, dense flesh with deep, old-fashioned flavour.</p><div class="meta">Harvest: small batches</div>
-    <a class="btn btn-wa btn-sm" data-wa="Organic Pumpkins" href="#order">Reserve via WhatsApp</a></div>
+    <a class="btn btn-wa btn-sm" data-wa="Organic Pumpkins" href="#order"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg> Reserve via WhatsApp</a></div>
    </article>
    <article class="card reveal" data-s="waitlist">
     <div class="card-img" style="background:#f3e2c2"><svg viewBox="0 0 120 100"><use href="#butternut"/></svg><span class="tag waitlist">Waitlist Open</span></div>
     <div class="card-body"><h3>Organic Butternuts</h3><p>Smooth, nutty and naturally sweet. Perfect for soups, roasting and baby-friendly purees.</p><div class="meta">Next harvest: join the list</div>
-    <a class="btn btn-wa btn-sm" data-wa="Organic Butternuts" href="#order">Reserve via WhatsApp</a></div>
+    <a class="btn btn-wa btn-sm" data-wa="Organic Butternuts" href="#order"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg> Reserve via WhatsApp</a></div>
    </article>
    <article class="card reveal" data-s="growing">
     <div class="card-img" style="background:#ecd9de"><svg viewBox="0 0 120 100"><use href="#onion"/></svg><span class="tag growing">Growing</span></div>
     <div class="card-body"><h3>Red Onions (Kitongu)</h3><p>Firm, pungent Kitongu onions grown without chemicals. Coming up in the beds now.</p><div class="meta">Maturing in the field</div>
-    <a class="btn btn-wa btn-sm" data-wa="Red Onions (Kitongu)" href="#order">Reserve via WhatsApp</a></div>
+    <a class="btn btn-wa btn-sm" data-wa="Red Onions (Kitongu)" href="#order"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg> Reserve via WhatsApp</a></div>
    </article>
    <article class="card reveal" data-s="growing">
     <div class="card-img" style="background:#d8ebde"><svg viewBox="0 0 120 100"><use href="#greens"/></svg><span class="tag growing">Growing</span></div>
     <div class="card-body"><h3>Seasonal Leafy Greens &amp; Vegetables</h3><p>A rotating basket of whatever is freshest on the farm, picked the day it ships.</p><div class="meta">Varies by season</div>
-    <a class="btn btn-wa btn-sm" data-wa="Seasonal Leafy Greens & Vegetables" href="#order">Reserve via WhatsApp</a></div>
+    <a class="btn btn-wa btn-sm" data-wa="Seasonal Leafy Greens & Vegetables" href="#order"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg> Reserve via WhatsApp</a></div>
    </article>
   </div>
  </div>
@@ -245,8 +254,8 @@
     <small>Order &amp; waitlist line</small>
     <div class="num">+254 700 123 456</div>
     <div class="row">
-     <a class="btn btn-wa btn-sm" href="https://wa.me/254700123456?text=Hello%20Kanya%20Farm%2C%20I%27d%20like%20to%20join%20the%20harvest%20waitlist." target="_blank" rel="noopener">Chat on WhatsApp</a>
-     <a class="btn btn-primary btn-sm" href="tel:+254700123456">Call now</a>
+     <a class="btn btn-wa btn-sm" href="https://wa.me/254700123456?text=Hello%20Kanya%20Farm%2C%20I%27d%20like%20to%20join%20the%20harvest%20waitlist." target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg> Chat on WhatsApp</a>
+     <a class="btn btn-primary btn-sm" href="tel:+254700123456"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg> Call now</a>
     </div>
    </div>
   </div>
@@ -259,7 +268,7 @@
     <label>Delivery location<select name="location" required><option value="">Select location</option><option>Nanyuki</option><option>Nairobi</option><option>Other (tell us on WhatsApp)</option></select></label>
    </div>
    <div class="msg" id="formMsg" role="alert"></div>
-   <button class="btn btn-primary" type="submit">Send via WhatsApp</button>
+   <button class="btn btn-primary" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg> Send via WhatsApp</button>
    <p class="form-note">Submitting opens WhatsApp with your details filled in, so you can send them straight to Kanya Farm.</p>
   </form>
  </div>
@@ -293,7 +302,7 @@
      <a href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 60 80"><rect width="60" height="80" fill="#1B4332"/><use href="#seed" x="15" y="12" width="30" height="45"/></svg></a>
      <a href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener" tabindex="-1"><svg viewBox="0 0 32 32"><rect width="32" height="32" fill="#FAF8F5"/><use href="#leaf" x="4" y="4" width="24" height="24"/></svg></a>
     </div>
-    <a class="btn btn-green" href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener">Follow @kanya.farm</a>
+    <a class="btn btn-green" href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg> Follow @kanya.farm</a>
    </div>
   </div>
  </div>
@@ -304,14 +313,14 @@
  <div class="container">
   <div class="f-grid">
    <div><a href="#top" class="logo"><svg><use href="#leaf"/></svg><span>Kanya Farm</span></a><p>Organic harvests and indigenous seed saving, grown with love in Nanyuki.</p></div>
-   <div><h4>Visit &amp; order</h4><ul><li>Location: Nanyuki, Kenya</li><li>Order &amp; Waitlist Line: <a href="tel:+254700123456">+254 700 123 456</a></li></ul></div>
-   <div><h4>Follow along</h4><ul><li><a href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener">@kanya.farm</a></li></ul></div>
+   <div><h4>Visit &amp; order</h4><ul><li class="fi"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> Location: Nanyuki, Kenya</li><li class="fi"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg> Order &amp; Waitlist Line: <a href="tel:+254700123456">+254 700 123 456</a></li></ul></div>
+   <div><h4>Follow along</h4><ul><li class="fi"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg> <a href="https://www.instagram.com/kanya.farm/" target="_blank" rel="noopener">@kanya.farm</a></li></ul></div>
   </div>
   <p class="copy">© 2026 Kanya Farm. All rights reserved. | <a href="https://wa.me/254723029744?text=Hello%21%20I%20saw%20the%20Kanya%20Farm%20website.%20I%27d%20like%20to%20own%20the%20domain%20kanyafarm.com%20and%20get%20a%20website%20developed." target="_blank" rel="noopener">Want to own this domain and get a website developed? Chat on WhatsApp</a></p>
  </div>
 </footer>
 
-<a class="float-wa" href="https://wa.me/254700123456" target="_blank" rel="noopener" aria-label="Chat with Kanya Farm on WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.1c-.2.6-1.3 1.2-1.800 1.2-.5.1-1 .2-3.300-.7-2.800-1.2-4.600-4-4.700-4.200-.1-.2-1.1-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.9 2.100c.1.2.1.400 0 .5l-.4.600-.4.400c-.1.2-.3.300-.1.600.2.300.8 1.3 1.700 2.100 1.2 1 2.100 1.3 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l2 .9c.3.200.5.200.5.400.1.100.1.700-.1 1.3z"/></svg></a>
+<a class="float-wa" href="https://wa.me/254700123456" target="_blank" rel="noopener" aria-label="Chat with Kanya Farm on WhatsApp"><svg class="ic" aria-hidden="true" style="width:30px;height:30px;color:#fff"><use href="#i-wa"/></svg></a>
 
 <!-- Domain offer modal -->
 <div class="modal" id="offerModal" role="dialog" aria-modal="true" aria-labelledby="offerTitle" hidden>
@@ -323,7 +332,7 @@
   <p>Enjoying the site? This domain is available to buy. Send us a message on WhatsApp to make an offer or ask questions.</p>
   <div class="offer-price"><b id="offerUsd">$101</b><span id="offerKes">≈ KES 13,252.21</span><small id="offerRate">at a rate of 131.21 KES per USD</small></div>
   <div class="row">
-   <a class="btn btn-wa" id="offerWa" href="#" target="_blank" rel="noopener">Text us on WhatsApp</a>
+   <a class="btn btn-wa" id="offerWa" href="#" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg> Text us on WhatsApp</a>
    <button class="btn btn-ghost" id="offerLater" type="button">Maybe later</button>
   </div>
  </div>
